@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículum Vitae</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos_v2.css">
+</head>
+
+<body>
+    <div class="contenedor">
+        <div class="lado_izquierdo">
+            <div class="profiletext">
+                <div class="imgbx">
+                    <img id="autoretrato" alt="Foto de perfil">
+                </div>
+                <h2>
+                    <span id="encabezado">Cargando perfil…</span><br><span>Diseñador Web</span>
+                </h2>
+            </div>
+
+            <div class="contactinfo">
+                <h3 class="titulo">Información personal</h3>
+                <ul>
+                    <li>
+                        <span class="icon"><i class="fa fa-birthday-cake" aria-hidden="true"></i></span>
+                        <span class="texto" id="edad"></span>
+                    </li>
+                    <li>
+                        <span class="icon"><i class="fa fa-map-marker" aria-hidden="true"></i></span>
+                        <span class="texto" id="direccion"></span>
+                    </li>
+                    <li>
+                        <span class="icon"><i class="fa fa-mobile" aria-hidden="true"></i></span>
+                        <span class="texto" id="telefono"></span>
+                    </li>
+                    <li>
+                        <span class="icon"><i class="fa fa-envelope-o" aria-hidden="true"></i></span>
+                        <span class="texto" id="email"></span>
+                    </li>
+                </ul>
+            </div>
+            <div class="redes_sociales">
+                <ul>
+                    <li>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook"><span class="icon"><i class="fa fa-facebook-square" aria-hidden="true"></i></span></a>
+                    </li>
+                    <li>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram"><span class="icon"><i class="fa fa-instagram" aria-hidden="true"></i></span></a>
+                    </li>
+                    <li>
+                        <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" title="Twitter" aria-label="Twitter"><span class="icon"><i class="fa fa-twitter-square" aria-hidden="true"></i></span></a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><span class="icon"><i class="fa fa-linkedin-square" aria-hidden="true"></i></span></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="lado_derecho">
+            <nav aria-label="Secciones del currículum">
+                <div class="menu_seleccionable">
+                    <ul>
+                        <li>
+                            <button type="button" data-seccion="perfil" aria-pressed="true">
+                                <span class="icon"><i class="fa fa-user-circle" aria-hidden="true"></i></span>
+                                <span class="texto">Perfil</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" data-seccion="educacion" aria-pressed="false">
+                                <span class="icon"><i class="fa fa-graduation-cap" aria-hidden="true"></i></span>
+                                <span class="texto">Educación</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" data-seccion="experiencia" aria-pressed="false">
+                                <span class="icon"><i class="fa fa-briefcase" aria-hidden="true"></i></span>
+                                <span class="texto">Experiencia laboral</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" data-seccion="habilidades" aria-pressed="false">
+                                <span class="icon"><i class="fa fa-cog" aria-hidden="true"></i></span>
+                                <span class="texto">Habilidades</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" data-seccion="intereses" aria-pressed="false">
+                                <span class="icon"><i class="fa fa-book" aria-hidden="true"></i></span>
+                                <span class="texto">Intereses</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <section aria-live="polite">
+                <div class="about">
+                    <h2 class="titulo2" id="resultado_datos_titulo"></h2>
+                    <div id="resultado_datos_texto"></div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <script src="js/myscript_v2.js"></script>
+</body>
+</html>

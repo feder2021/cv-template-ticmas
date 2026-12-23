@@ -4,13 +4,20 @@
 
 A one-page CV template built with HTML, CSS and JavaScript, with no frameworks or build step. It was made for a web development course at Ticmas in 2023.
 
-Live site: https://feder2021.github.io
+The repository keeps two versions:
+
+| Version | Page | Files |
+|---|---|---|
+| 1, original (2023) | https://feder2021.github.io | `index.html`, `css/estilos.css`, `js/myscript.js` |
+| 2, revised | https://feder2021.github.io/index_v2.html | `index_v2.html`, `css/estilos_v2.css`, `js/myscript_v2.js` |
+
+Version 1 is kept as it was submitted. Version 2 fixes its errors: the page overflowed on mobile screens, the menu stopped working if the API request failed, a call with no argument raised an error on every load, and some skills were repeated. It also makes the menu usable with the keyboard.
 
 ## How it works
 
 - On each load, the page requests a random profile from the [Random User Generator](https://randomuser.me) API and fills in the photo, name, age, location, phone and email. The person shown is fictitious and changes on every reload.
-- The menu buttons (profile, education, work experience, skills, interests) swap the content of the right-hand panel. Those sections hold placeholder text, and the social icons link to the home page of each site. The menu works even if the API request fails.
-- The layout uses CSS Grid and Flexbox. It changes to a single column below 1150 px, and the menu uses two columns below 600 px.
+- The menu buttons (profile, education, work experience, skills, interests) swap the content of the right-hand panel. Those sections hold placeholder text, and the social icons link to the home page of each site. In version 2, the menu works even if the API request fails.
+- The layout uses CSS Grid and Flexbox and changes to a single column below 1150 px. In version 2, the menu uses two columns below 600 px.
 
 ## Technologies
 
@@ -21,15 +28,18 @@ Live site: https://feder2021.github.io
 ## Structure
 
 ```
-index.html          page
-css/estilos.css     styles
-js/myscript.js      API request and menu
+index.html          page, version 1
+css/estilos.css     styles, version 1
+js/myscript.js      API request and menu, version 1
+index_v2.html       page, version 2
+css/estilos_v2.css  styles, version 2
+js/myscript_v2.js   API request and menu, version 2
 images/favicon.png  tab icon
 ```
 
 ## Running it locally
 
-Open `index.html` in a browser. It needs an internet connection, because the profile, the icons and the font are loaded from external services.
+Open `index.html` or `index_v2.html` in a browser. It needs an internet connection, because the profile, the icons and the font are loaded from external services.
 
 ## License
 

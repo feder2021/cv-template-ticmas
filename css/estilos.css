@@ -8,6 +8,8 @@
 
 body{
   background: #1D67A8;
+  background: -moz-linear-gradient(izquierda, #1D67A8 0%, #288EE7 51%, #FFFFFF 100%);
+  background: -webkit-linear-gradient(izquierda, #1D67A8 0%, #288EE7 51%, #FFFFFF 100%);
   background: linear-gradient(to right, #1D67A8 0%, #288EE7 51%, #FFFFFF 100%);
   
   display: flex;
@@ -60,10 +62,7 @@ body{
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
 
-.profiletext .imgbx img:not([src]){
-  visibility: hidden;
 }
 
 .profiletext h2{
@@ -170,16 +169,9 @@ body{
 }
 
 .menu_seleccionable ul li{
-  list-style: none;
-  display: flex;
-}
-
-.menu_seleccionable button{
-  flex: 1;
-  border: none;
-  font: inherit;
   text-align: center;
   position: relative;
+  list-style: none;
   background-color:#003147;
   margin: 10px 10px;
   -webkit-border-radius: 30px;
@@ -190,25 +182,18 @@ body{
   cursor: pointer;
 }
 
-.menu_seleccionable button:hover,
-.menu_seleccionable button[aria-pressed="true"]{
+.menu_seleccionable ul li:hover{
   background-color: #0099cc;
 }
 
-.menu_seleccionable button:focus-visible,
-.redes_sociales a:focus-visible{
-  outline: 3px solid #ffb703;
-  outline-offset: 3px;
-}
-
-.menu_seleccionable button span{
+.menu_seleccionable ul li span{
   color: #fff;
   font-weight: 700;
   text-transform: uppercase;
 }
 
-.menu_seleccionable button .icon{
-  display: block;
+.menu_seleccionable ul li .icon{
+  width: 30px;
   font-size: 50px;
   color: #fff;
 }
@@ -275,7 +260,44 @@ margin-bottom: 20px;
   background: #848c90;
 }
 
-.about .box_habilidades .porcentaje .nivel{
+.about .box_habilidades .porcentaje .habilidad_1{
+  width: 95%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: #03a9f4;
+}
+
+.about .box_habilidades .porcentaje .habilidad_2{
+  width: 85%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: #03a9f4;
+}
+
+.about .box_habilidades .porcentaje .habilidad_3{
+  width: 65%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: #03a9f4;
+}
+
+.about .box_habilidades .porcentaje .habilidad_4{
+  width: 75%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: #03a9f4;
+}
+
+.about .box_habilidades .porcentaje .habilidad_5{
+  width: 95%;
   position: absolute;
   top: 0;
   left: 0;
@@ -307,64 +329,29 @@ margin-bottom: 20px;
 }
 
 @media(max-width:1150px){
+  .contenedor{
+    margin:10px;
+    grid-template-columns: repeat(1,1fr);
+  }
   body{
-    display: block;
     background: #1D67A8;
   }
-  .contenedor{
-    width: auto;
-    min-height: 0;
-    margin: 10px;
-    grid-template-columns: minmax(0, 1fr);
-  }
+
 }
 
 @media(max-width:600px){
-  .contenedor .lado_izquierdo,
-  .contenedor .lado_derecho{
-    padding: 20px;
+  .contenedor{
+    margin:10px;
+    grid-template-columns: repeat(1,1fr);
+  }
+  body{
+    background: #1D67A8;
   }
 
-  .menu_seleccionable ul{
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    padding: 0;
-  }
-
-  .menu_seleccionable ul li:last-child{
-    grid-column: 1 / -1;
-  }
-
-  .menu_seleccionable button{
-    margin: 6px;
-    padding: 12px 6px;
-  }
-
-  .menu_seleccionable button .icon{
-    font-size: 32px;
-  }
-
-  .redes_sociales ul li .icon{
-    font-size: 40px;
-  }
-
-  .about .titulo2{
-    font-size: 24px;
-    letter-spacing: 2px;
-  }
-
-  .about .box{
+  .about .box {
+    display: flex; 
     flex-direction: column;
-  }
+    margin: 20px 0px;
+}  
 
-  .about .box_habilidades{
-    grid-template-columns: 110px 1fr;
-  }
-
-  .about .intereses ul li{
-    font-size: 20px;
-  }
-
-  .about .intereses ul li .fa{
-    margin-right: 20px;
-  }
 }
