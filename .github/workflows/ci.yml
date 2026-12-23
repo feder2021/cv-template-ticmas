@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: |
+          npm ci
+          npx puppeteer browsers install chrome
+
+      - name: Version 1 is unchanged since 2023
+        run: git diff --exit-code d435bcf -- index.html css/estilos.css js/myscript.js
+
+      - name: HTML validation of version 2
+        run: npm run lint:html
+
+      - name: JavaScript syntax of version 2
+        run: npm run lint:js
+
+      - name: Browser test of version 2
+        run: |
+          npm test | tee test.log
+          grep -qx "RESULT: OK" test.log

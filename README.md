@@ -2,6 +2,8 @@
 
 [Leer en español](README.es.md)
 
+[![CI](https://github.com/feder2021/cv-template-ticmas/actions/workflows/ci.yml/badge.svg)](https://github.com/feder2021/cv-template-ticmas/actions/workflows/ci.yml)
+
 A one-page CV template built with HTML, CSS and JavaScript, with no frameworks or build step. It was made for a web development course at Ticmas in 2023.
 
 The repository keeps two versions:
@@ -35,11 +37,32 @@ index_v2.html       page, version 2
 css/estilos_v2.css  styles, version 2
 js/myscript_v2.js   API request and menu, version 2
 images/favicon.png  tab icon
+images/avatar.svg   placeholder photo, version 2
+tests/test_v2.js    browser test of version 2
+package.json        test dependencies (not needed to view the page)
 ```
 
 ## Running it locally
 
 Open `index.html` or `index_v2.html` in a browser. It needs an internet connection, because the profile, the icons and the font are loaded from external services.
+
+## Tests
+
+The CI checks, on every push, that:
+
+- version 1 has not changed since 2023;
+- `index_v2.html` passes [html-validate](https://html-validate.org) with the recommended rules;
+- `js/myscript_v2.js` has no syntax errors;
+- the browser test passes. It opens version 2 in headless Chrome with a mocked Random User API and checks 43 cases: the profile data, the five menu sections, the keyboard, the mobile layout without horizontal overflow, the absence of console errors, and the behaviour when the API returns an error or cannot be reached.
+
+To run them locally (Node.js 22 or later):
+
+```sh
+npm install
+npm run lint:html
+npm run lint:js
+npm test
+```
 
 ## License
 

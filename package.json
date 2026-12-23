@@ -1,0 +1,14 @@
+{
+  "name": "cv-template-ticmas",
+  "private": true,
+  "description": "Checks for version 2 of the CV page",
+  "scripts": {
+    "lint:html": "html-validate index_v2.html",
+    "lint:js": "node --check js/myscript_v2.js",
+    "test": "node tests/test_v2.js"
+  },
+  "devDependencies": {
+    "html-validate": "11.30.0",
+    "puppeteer": "26.3.0"
+  }
+}

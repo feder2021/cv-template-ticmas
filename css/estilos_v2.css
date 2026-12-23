@@ -62,10 +62,6 @@ body{
   object-fit: cover;
 }
 
-.profiletext .imgbx img:not([src]){
-  visibility: hidden;
-}
-
 .profiletext h2{
   color: #fff;
   font-size: 1.5em;

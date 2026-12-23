@@ -2,6 +2,8 @@
 
 [Read in English](README.md)
 
+[![CI](https://github.com/feder2021/cv-template-ticmas/actions/workflows/ci.yml/badge.svg)](https://github.com/feder2021/cv-template-ticmas/actions/workflows/ci.yml)
+
 Plantilla de currículum de una sola página hecha con HTML, CSS y JavaScript, sin frameworks ni compilación. Fue realizada para un curso de desarrollo web de Ticmas, en 2023.
 
 El repositorio conserva dos versiones:
@@ -35,11 +37,32 @@ index_v2.html       página, versión 2
 css/estilos_v2.css  estilos, versión 2
 js/myscript_v2.js   pedido a la API y menú, versión 2
 images/favicon.png  ícono de la pestaña
+images/avatar.svg   foto de reemplazo, versión 2
+tests/test_v2.js    prueba en el navegador de la versión 2
+package.json        dependencias de las pruebas (no hacen falta para ver la página)
 ```
 
 ## Ejecución local
 
 Abrir `index.html` o `index_v2.html` en un navegador. Requiere conexión a internet, porque el perfil, los íconos y la fuente se cargan desde servicios externos.
+
+## Pruebas
+
+En cada push, la integración continua comprueba que:
+
+- la versión 1 no cambió desde 2023;
+- `index_v2.html` pasa [html-validate](https://html-validate.org) con las reglas recomendadas;
+- `js/myscript_v2.js` no tiene errores de sintaxis;
+- la prueba en el navegador pasa. Abre la versión 2 en Chrome sin interfaz, con la API Random User simulada, y verifica 43 casos: los datos del perfil, las cinco secciones del menú, el teclado, el diseño en celular sin desborde horizontal, la ausencia de errores en la consola y el comportamiento cuando la API devuelve un error o no responde.
+
+Para correrlas en local (Node.js 22 o posterior):
+
+```sh
+npm install
+npm run lint:html
+npm run lint:js
+npm test
+```
 
 ## Licencia
 
