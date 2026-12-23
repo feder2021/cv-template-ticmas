@@ -8,8 +8,8 @@ The repository keeps two versions:
 
 | Version | Page | Files |
 |---|---|---|
-| 1, original (2023) | https://feder2021.github.io | `index.html`, `css/estilos.css`, `js/myscript.js` |
-| 2, revised | https://feder2021.github.io/index_v2.html | `index_v2.html`, `css/estilos_v2.css`, `js/myscript_v2.js` |
+| 1, original (2023) | https://feder2021.github.io/cv-template-ticmas/ | `index.html`, `css/estilos.css`, `js/myscript.js` |
+| 2, revised | https://feder2021.github.io/cv-template-ticmas/index_v2.html | `index_v2.html`, `css/estilos_v2.css`, `js/myscript_v2.js` |
 
 Version 1 is kept as it was submitted. Version 2 fixes its errors: the page overflowed on mobile screens, the menu stopped working if the API request failed, a call with no argument raised an error on every load, and some skills were repeated. It also makes the menu usable with the keyboard.
 

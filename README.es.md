@@ -8,8 +8,8 @@ El repositorio conserva dos versiones:
 
 | Versión | Página | Archivos |
 |---|---|---|
-| 1, original (2023) | https://feder2021.github.io | `index.html`, `css/estilos.css`, `js/myscript.js` |
-| 2, corregida | https://feder2021.github.io/index_v2.html | `index_v2.html`, `css/estilos_v2.css`, `js/myscript_v2.js` |
+| 1, original (2023) | https://feder2021.github.io/cv-template-ticmas/ | `index.html`, `css/estilos.css`, `js/myscript.js` |
+| 2, corregida | https://feder2021.github.io/cv-template-ticmas/index_v2.html | `index_v2.html`, `css/estilos_v2.css`, `js/myscript_v2.js` |
 
 La versión 1 se conserva tal como se entregó. La versión 2 corrige sus errores: la página se desbordaba en pantallas de celular, el menú dejaba de funcionar si fallaba el pedido a la API, una llamada sin argumento daba un error en cada carga y algunas habilidades estaban repetidas. Además, el menú se puede usar con el teclado.
 
